@@ -1,4 +1,4 @@
-// File: /Users/praveenmalagudi/Desktop/qr-matching/app/layout.tsx
+// File: /Users/praveenmalagudi/Desktop/qr code detection/app/layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
